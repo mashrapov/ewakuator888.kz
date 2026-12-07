@@ -1,0 +1,14 @@
+# Локальные настройки Claude Code (превью-сервер)
+.claude/
+
+# Старая версия сайта: хранится только локально, новой странице не нужна
+index-old.html
+1.png
+2.jpg
+css/
+vendor/
+
+# Системный мусор
+Thumbs.db
+Desktop.ini
+.DS_Store
